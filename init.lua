@@ -31,7 +31,7 @@ local up = vector.new(0, 1, 0)
 
 local function add_particle_spawner(lpos, player)
 	-- wind-based velocity and acceleration
-	local w = breasy.get_wind(vector.add(lpos, up), true)
+	local w = breasy.get_occluded_wind(vector.add(lpos, up), true)
 	local ws = vector.length(w) -- do something with wind speed.
 
 	-- Important to drop the packets sent to clients by a lot.
