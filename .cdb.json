@@ -1,0 +1,11 @@
+{
+   "$author" : "bas080",
+   "$version" : "0.0.0",
+   "dev_state" : "ACTIVELY_DEVELOPED",
+   "license" : "LGPL-2.1-only",
+   "media_license" : "LGPL-2.1-only",
+   "name" : "breasy_particles",
+   "short_description" : "Breasy particles adds wind particles to the world.",
+   "title" : "Breasy Particles",
+   "type" : "MOD"
+}
